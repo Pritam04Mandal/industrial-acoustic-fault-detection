@@ -35,7 +35,7 @@ A full-stack system that classifies industrial machine sounds as **normal** or *
 ### 1 — Clone
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/industrial-acoustic-fault-detection.git
+git clone https://github.com/pritam04mandal/industrial-acoustic-fault-detection.git
 cd industrial-acoustic-fault-detection
 ```
 
